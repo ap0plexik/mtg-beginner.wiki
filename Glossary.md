@@ -1,0 +1,53 @@
+- Aura: An aura is an enchantment card that can be attached to another permanent, usually a creature. Auras give the permanent they're attached to additional abilities, but if the permanent is destroyed, the aura will also be destroyed.
+- Basic Land: A basic land is a type of land card that produces one type of mana, such as a Plains, Island, Swamp, Mountain, or Forest.
+- Color: Each card in MTG has one or more colors associated with it. The colors are white, blue, black, red, and green. The color of a card can affect its mana cost, abilities, and interactions with other cards.
+- Colorless: A card that is colorless doesn't have any of the five MTG colors. Colorless cards are typically artifacts or have abilities that produce generic mana.
+- Combat Damage: Combat damage is damage that is dealt during the combat phase of the game when creatures attack or block. The amount of combat damage a creature deals is equal to its power.
+- Control: When you control a permanent or spell, you're the player who is currently in charge of it. You can control creatures, artifacts, enchantments, lands, and planeswalkers.
+- Controller: The controller of a permanent or spell is the player who currently has control of it.
+- Cost: The cost of a spell or ability is the amount of mana and other resources required to cast or activate it.
+- Counter a Spell or Ability: To counter a spell or ability means to prevent it from resolving or taking effect. This is usually done using a counter spell card.
+- Counter on a Permanent: Counters are used to keep track of various effects that change the abilities and characteristics of permanents. Counters can be placed on creatures, artifacts, and other types of permanents to represent an increase or decrease in power, toughness, or other abilities.
+- Damage: Damage is a mechanic that represents harm dealt to creatures or players. A creature or player with damage equal to or greater than its toughness or life total is destroyed or loses the game, respectively.
+- Deathtouch: Deathtouch is an ability that allows a creature to destroy any other creature it deals damage to, regardless of its toughness. This ability makes deathtouch creatures very effective at blocking and fighting other creatures.
+- Defender: A creature with defender can't attack. It's meant to be used for blocking incoming attacks from opposing creatures.
+- Destroy: To destroy a permanent means to send it from the battlefield to its owner's graveyard. This can be done by combat damage, spells or abilities that say "destroy," or other effects that cause destruction.
+- Discard: To discard a card means to put it from your hand into your graveyard. This can be done voluntarily as part of a cost, or involuntarily as a result of an opponent's spell or ability.
+- Double Strike: Double strike is an ability that allows a creature to deal combat damage twice in each combat phase - once during the first strike combat damage step, and again during the normal combat damage step.
+- Enchant: To enchant a permanent means to attach an aura card to it, giving it additional abilities or characteristics.
+- Enters the Battlefield: "Enters the battlefield" is a term used to describe when a permanent comes into play on the battlefield from the hand, library, or other zone. This can trigger various effects or abilities.
+- Equipment: Equipment is a type of artifact that can be attached to a creature to give it additional abilities or bonuses. Equipment can be "equipped" for a cost, and can be moved from one creature to another.
+- Exile: Exile is a mechanic that removes a card from the game, removing it from all zones and preventing it from being returned to the game. This is different from the graveyard, where cards can often be returned to the game.
+- First Strike: First strike is an ability that allows a creature to deal combat damage before other creatures without first strike or double strike. This can make first strike creatures very effective in combat, as they can often destroy opposing creatures before they get a chance to fight back.
+- Flash: Flash is an ability that allows a creature or other spell or ability to be cast at any time, including during an opponent's turn.
+- Flashback: Flashback is a keyword ability that allows a player to cast a card from their graveyard by paying its flashback cost, which is usually higher than its regular mana cost.
+- Flying: Flying is an ability that allows a creature to be blocked only by other creatures with flying or reach. Creatures without flying or reach cannot block a creature with flying.
+- Goad: Goad is an ability that forces a creature to attack during its controller's next combat phase if able, but it can only attack a player other than the controller of the goading effect.
+- Haste: Haste is an ability that allows a creature to attack or use abilities that have the tap symbol as soon as it enters the battlefield, rather than waiting a turn.
+- Hexproof: Hexproof is an ability that prevents a permanent from being the target of spells or abilities its opponents control. This includes both targeted and untargeted effects.
+- Indestructible: Indestructible is an ability that prevents a permanent from being destroyed by any effect, including combat damage or spells that say "destroy."
+- Leaves the Battlefield: "Leaves the battlefield" is a term used to describe when a permanent is moved from the battlefield to another zone, such as the graveyard or exile. This can trigger various effects or abilities.
+- Legendary: Legendary is a supertype that can be applied to creatures, artifacts, and lands. Only one permanent with the same legendary name can be on the battlefield at the same time. If another permanent with the same legendary name enters the battlefield, the first one is put into its owner's graveyard.
+- Lifelink: Lifelink is an ability that causes a player to gain life equal to the damage dealt by a creature with lifelink. This can be very powerful in gaining life quickly, and can also be used to stabilize in the late game.
+- Mana: Mana is the resource used to cast spells and activate abilities. It can be produced by lands, artifacts, and some creatures.
+- Mana Ability: A mana ability is an ability that generates mana, and doesn't use the stack. This means that it can be activated at any time, even in response to another spell or ability.
+- Mana Value: The amount of mana required to cast a spell or activate an ability.
+- Menace: A creature ability that means it can only be blocked by two or more creatures.
+- Mulligan: A process at the beginning of a game where a player can shuffle their hand back into their deck and draw a new hand with one less card. This is usually done if the starting hand is not playable.
+- Opponent: The player that you are playing against.
+- Owner: The player who has control of a permanent, regardless of who put it onto the battlefield.
+- Permanent: A card or token that remains on the battlefield until it is destroyed, exiled, or otherwise removed.
+- Planeswalker: A type of permanent that represents a powerful ally or enemy that can be called upon for assistance during a game.
+- Player: A person who is playing the game.
+- Put onto the Battlefield: When a card is played directly onto the battlefield, bypassing the usual casting process. This can occur with certain cards or abilities.
+- Reach: A creature ability that allows it to block or be blocked by flying creatures.
+- Sacrifice: To destroy a permanent you control in exchange for some other effect.
+- Scry: To look at the top card(s) of your library and decide whether to keep them there or put them on the bottom of your library.
+- Source: The origin of a spell, ability, or effect.
+- Spell: A card that is played from a player's hand, with the ability to have a variety of effects on the game.
+- Tap: To tap a card means to turn it sideways to indicate that it has been used to generate mana or has attacked, or used its ability that requires tapping. A tapped card can't be used again until it is untapped during the untap step of its owner's turn.
+- Token: A physical object that represents a creature, artifact, or other permanent in the game.
+- Trample: A creature ability that allows it to assign excess combat damage to a defending player or planeswalker if its blockers are destroyed.
+- Vigilance: A creature ability that allows it to attack without tapping, meaning it can also block in the same turn.
+- X (Mana Cost): A type of mana cost that allows a player to pay any amount of mana to cast a spell, with the effect scaling based on the amount of mana paid.
+- You: Refers to the player actively controlling the card or effect in question.
