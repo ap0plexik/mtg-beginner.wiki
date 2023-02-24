@@ -1,5 +1,5 @@
 ## Before The Game
-1.  **Choose a Pre-built deck**<br>For beginners, it's best to start with a pre-built deck that contains a mix of creature cards, spells, and lands. Pre-built decks are designed to be balanced and offer a good mix of creatures, spells, and lands. They're a great starting point for new players because they offer a variety of card types that can be used in different ways. There are many different pre-built decks available, so choose one that looks interesting to you. 
+1.  **Choose a Pre-built deck**<br>For beginners, it's best to start with a pre-built deck that contains a mix of creature cards, spells, and lands. Pre-built decks are designed to be balanced and offer a good mix of these. They're a great starting point for new players because they offer a variety of card types that can be used in different ways. There are many different pre-built decks available, so choose one that looks interesting to you. 
 1.  **Learn the Objective**<br>The objective of the game is to reduce your opponent's life total from 20 to 0. You can do this by attacking with creatures or casting spells that deal damage to your opponent.
 1. **Shuffle your Deck**<br>Shuffle your deck thoroughly so that the cards are randomized.
 1. **Draw your opening hand**<br>Draw 7 cards from the top of your deck to form your opening hand.
