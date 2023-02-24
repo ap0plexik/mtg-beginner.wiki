@@ -11,4 +11,6 @@
 1. **Cast spells and play creatures**<br>You can play spells and creatures from your hand by paying their mana cost, which is listed in the upper right-hand corner of the card. To pay for a card, you need to tap lands that produce the required amount of mana. Once you've paid the mana cost, you can place the card on the table and use its abilities.
 1. **Attack your opponent**<br>You can attack your opponent with your creatures by tapping them and declaring them as attackers. Your opponent can block your attackers with their own creatures. If your creatures go unblocked, they will deal damage to your opponent's life total. Note that if you are being attacked, your tapped creatures cannot block.
 1. **End your turn**<br>Once you have taken all of your actions, your turn ends and play passes to your opponent. During your opponent's turn, you can't play any spells or creatures unless you have an instant card or a card with flash.
+
+## Ending The Game
 1. **Continue playing until one player wins**<br>Players take turns playing cards, attacking, and defending until one player reduces their opponent's life total to 0. The game continues until one player reduces their opponent's life total to 0. Players take turns playing cards, attacking, and defending until one player achieves the objective of the game.
